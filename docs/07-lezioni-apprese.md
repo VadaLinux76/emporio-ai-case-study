@@ -38,6 +38,18 @@ Un esempio di comando scritto male nelle istruzioni viene copiato alla lettera. 
 ### Nessun parametro inventato
 Quando un parametro tecnico non era noto, la regola è stata: chiederlo, non stimarlo. Le stime di tempo si calcolano solo da lavori reali registrati.
 
+### Un server MCP con regole proprie, non un accesso diretto
+Per dare agli agenti sito e negozio non si è usato l'accesso completo delle API, ma due piccoli server MCP con poche operazioni definite. I controlli stanno nel server: si modificano solo bozze e prodotti disattivati, e un'operazione su un contenuto già pubblicato viene rifiutata con il motivo. Anche le utenze usate dal server hanno permessi minimi.
+*Conseguenza:* l'agente prepara il lavoro in autonomia, e la pubblicazione resta un gesto umano anche se l'agente sbaglia o riceve istruzioni malevole.
+
+### I messaggi di errore vanno pensati per l'agente
+In una prima versione i rifiuti arrivavano all'agente come un generico "errore nell'esecuzione". La libreria nasconde il testo delle eccezioni impreviste e mostra solo quello degli errori dichiarati. Riscritti come errori dichiarati, in italiano e con l'indicazione di chi deve agire, permettono all'agente di spiegare il rifiuto alla persona invece di riprovare.
+*Conseguenza:* ogni rifiuto dello strumento dice cosa non si può fare, perché, e chi può farlo.
+
+### Spostare un dominio porta con sé i vecchi record
+Spostando il dominio al nuovo DNS sono stati copiati anche i record del vecchio registrar, che puntavano alla pagina di parcheggio. Per questo il collegamento al tunnel non veniva creato, e il sito mostrava ancora il "dominio parcheggiato". La diagnosi è venuta dal confronto tra la configurazione attiva del tunnel, letta sul server, e la risposta pubblica del dominio.
+*Conseguenza:* dopo ogni migrazione DNS si controlla cosa risponde davvero il dominio, non solo che la configurazione sia salvata.
+
 ## Processo di sviluppo
 
 ### Collaudo su copie
@@ -48,6 +60,10 @@ Ogni modifica registra data, motivo, collaudo e "da verificare al primo uso real
 
 ### Più agenti di sviluppo, un solo registro
 Le modifiche sono fatte da agenti di coding diversi, ma tutti scrivono nello stesso registro e seguono la stessa procedura. Il confine di responsabilità tra i due è scritto esplicitamente, per evitare di modificare la stessa parte del sistema in parallelo.
+
+### Chi arriva dopo integra, non sovrascrive
+Durante un aggiornamento della documentazione, un altro agente stava modificando gli stessi file del repository. Prima di scrivere si è controllato lo stato del repository, si è aspettato che l'altro pubblicasse e si è ripartiti dalla sua versione.
+*Conseguenza:* prima di modificare un repository condiviso si controlla `git status`.
 
 ### Procedure scritte per essere eseguite da un agente
 Il prompt di passaggio di manutenzione è una procedura: cosa leggere, cosa non toccare, come collaudare, come documentare. Rende la manutenzione ripetibile anche se cambia l'agente che la esegue.
