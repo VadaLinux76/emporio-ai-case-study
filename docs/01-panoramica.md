@@ -21,7 +21,8 @@ Prima del sistema, il lavoro era tutto manuale:
 | **Gestionale** | Odoo 20 con numerazione ordini automatica, prodotti di servizio, IVA, magazzino materiali, utenti dedicati per gli agenti | Configurazione scritta come script, riapplicabile |
 | **Scheda tecnica** | Un agente di laboratorio prepara scheda con materiale, ordine delle lavorazioni, allineamento fronte/retro, tempo stimato | Pianificazione e documentazione; l'avvio macchina resta manuale |
 | **Tempi di macchina** | Database dei tempi reali, alimentato dall'avvio e dalla fine lavorazione; base per le stime future | Registrazione automatica dal software della macchina (sola lettura) |
-| **Incassi e fatture** | Creazione di link di pagamento via API, registrazione incassi, scheda pronta per la fattura | Nessun rimborso e nessun invio automatico al Sistema di Interscambio: le fatture si emettono a mano |
+| **Pagamenti** | Pagamenti online e in presenza con SumUp (link di pagamento, lettore, contanti), registrazione incassi, scheda pronta per la fattura | Nessun rimborso automatico; le fatture si emettono a mano |
+| **Spedizioni online** | Spedizioni degli ordini online con Packlink Pro | Spedizione gestita dalla persona con la piattaforma |
 | **Ricerca di mercato** | Una ricerca programmata a settimana, a rotazione su quattro aree di lavorazione, con rapporto strutturato | Interrogazione di API di analisi, con tetto di spesa per ciclo |
 | **Coordinamento** | Un agente segretaria riceve le richieste del titolare, le smista agli esperti, riporta gli esiti e produce un riepilogo | Avvisi periodici e riepilogo mattutino, solo se c'è qualcosa da dire |
 | **Conoscenza** | Documenti versionati (profilo del cliente tipo, catalogo, parametri macchina, listino) che gli agenti leggono e aggiornano | Copia notturna in archivio versionato |

@@ -1,5 +1,7 @@
 # Emporio Delle Occasioni: un caso reale di AI in azienda
 
+![Laboratorio artigianale Emporio Delle Occasioni](docs/img/copertina.jpg)
+
 Questo repository documenta, in forma tecnica, un sistema reale che usa agenti di intelligenza artificiale per automatizzare parte dei processi di una piccola azienda artigianale: oggetti personalizzati realizzati con una macchina laser / CNC / stampa 3D, venduti su ordinazione.
 
 L'obiettivo non è "sostituire le persone con l'AI", ma mostrare come un sistema di agenti coordinati possa:
