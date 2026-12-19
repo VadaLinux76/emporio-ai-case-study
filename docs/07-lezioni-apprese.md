@@ -42,6 +42,10 @@ Quando un parametro tecnico non era noto, la regola è stata: chiederlo, non sti
 Per dare agli agenti sito e negozio non si è usato l'accesso completo delle API, ma due piccoli server MCP con poche operazioni definite. I controlli stanno nel server: si modificano solo bozze e prodotti disattivati, e un'operazione su un contenuto già pubblicato viene rifiutata con il motivo. Anche le utenze usate dal server hanno permessi minimi.
 *Conseguenza:* l'agente prepara il lavoro in autonomia, e la pubblicazione resta un gesto umano anche se l'agente sbaglia o riceve istruzioni malevole.
 
+### Un permesso non è un test
+La chiave di accesso aveva permessi di lettura su catalogo e categorie, ma non di scrittura su categorie né su pagine informative. Prima di scrivere il codice si è verificato ogni permesso con una chiamata reale, e poi si è chiesta conferma per l'ampliamento. Un collaudo che crea e rimuove un elemento di prova ha anche mostrato un errore di lettura nel controllo della categoria madre: corretto e ricollaudato.
+*Conseguenza:* ogni nuovo strumento parte da una chiamata reale all'API, non dalla documentazione.
+
 ### I messaggi di errore vanno pensati per l'agente
 In una prima versione i rifiuti arrivavano all'agente come un generico "errore nell'esecuzione". La libreria nasconde il testo delle eccezioni impreviste e mostra solo quello degli errori dichiarati. Riscritti come errori dichiarati, in italiano e con l'indicazione di chi deve agire, permettono all'agente di spiegare il rifiuto alla persona invece di riprovare.
 *Conseguenza:* ogni rifiuto dello strumento dice cosa non si può fare, perché, e chi può farlo.

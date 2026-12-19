@@ -45,8 +45,8 @@ Stato al 19/12/2026. Il lavoro è affidato a un agente di sviluppo (Hermes) che 
 | # | Attività | Prepara l'agente | Decide o inserisce il titolare |
 |---|---|---|---|
 | 1 | **Email del negozio** | Record DNS da creare per ricevere posta e per l'autenticazione dei messaggi (SPF, DKIM, DMARC); prova di invio | Indirizzo, record su Cloudflare, credenziali SMTP |
-| 2 | **Pagine legali e informative** | Bozze di condizioni di vendita, recesso (escluso per i prodotti personalizzati), garanzia, privacy, cookie, spedizioni, chi siamo, con le fonti normative | Dati aziendali, approvazione, controllo di un professionista |
-| 3 | **Categorie** | Proposta di albero basata sui prodotti veri e sulle ricerche di mercato; creazione dopo l'approvazione | Approvazione |
+| 2 | **Pagine legali e informative** | Strumento pronto e collaudato: crea pagine disattivate. Le pagine già presenti nel negozio sono attive con testi non approvati, da verificare. Bozze di condizioni di vendita, recesso (escluso per i prodotti personalizzati), garanzia, privacy, cookie, spedizioni, chi siamo, con le fonti normative | Dati aziendali, approvazione, controllo di un professionista |
+| 3 | **Categorie** | Strumento pronto e collaudato: crea categorie disattivate. Proposta dell'albero basata sui prodotti veri e sulle ricerche di mercato | Approvazione e attivazione |
 | 4 | **Spedizioni** | Modulo dell'aggregatore di spedizioni da fonte ufficiale, misure dei pacchi, ritiro in laboratorio, disattivazione dei corrieri di esempio | Account e chiave API del servizio |
 | 5 | **Pagamenti** | Disattivazione dei metodi inutili, testi, ordini di prova in modalità test, poi annullati | Scelta dei metodi, account, chiavi, IBAN |
 | 6 | **Rifiniture e primi prodotti** | Logo, favicon, banner cookie, email in italiano; primi prodotti creati disattivati e coerenti con il gestionale | Controllo e attivazione |

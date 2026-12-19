@@ -60,7 +60,8 @@ Il sistema è organizzato in sei livelli. Ogni livello ha una responsabilità ch
 - **Sito ed e-commerce** (WordPress e PrestaShop): gli indirizzi del [sito](https://www.emporiodelleoccasioni.it) e dello [shop](https://shop.emporiodelleoccasioni.it) mostrano pagine temporanee. La [roadmap](08-roadmap.md) distingue l’apertura del negozio dalla pubblicazione automatica dei contenuti.
 - **Accesso degli agenti a sito ed e-commerce**: due server MCP dedicati, raggiungibili solo dal server. Ognuno usa un'utenza con permessi minimi: un redattore per il sito, una chiave webservice limitata per il negozio. Le regole stanno nel codice del server:
   - sul sito si lavora solo su bozze, che si possono proporre per la revisione;
-  - sul negozio si lavora solo su prodotti disattivati, con prezzi IVA inclusa calcolati sulle aliquote italiane;
+  - sul negozio si lavora solo su bozze disattivate (prodotti, categorie e pagine informative), con prezzi IVA inclusa calcolati sulle aliquote italiane;
+  - una checklist in sola lettura dice cosa manca prima dell'apertura;
   - gli ordini sono in sola lettura;
   - non si può pubblicare né cancellare;
   - le immagini si prendono solo dall'archivio grafiche.
