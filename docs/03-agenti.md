@@ -1,0 +1,34 @@
+# 3. Gli agenti
+
+Cinque agenti, ciascuno con un dominio, un set di strumenti e punti di controllo umani espliciti.
+
+| Agente | Ruolo | Strumenti | Cosa richiede una persona |
+|---|---|---|---|
+| **Segretaria** | Riceve le richieste del titolare, apre attività per gli esperti, riporta gli esiti, tiene un riepilogo periodico e risponde alle domande sullo stato degli ordini | Lettura del progetto, creazione di attività, promemoria | Nessuna decisione operativa. Non crea link di pagamento, non registra incassi, non modifica documenti |
+| **Accoglienza ordini** | Crea cliente e ordine nel gestionale, archivia le grafiche di riferimento, prepara l'anteprima, formula le domande in un solo messaggio, scrive l'ordine di lavoro | Strumento ordini, strumento anteprima | L'approvazione dell'anteprima da parte della responsabile commerciale |
+| **Laboratorio** | Scrive la scheda tecnica, organizza la coda per modulo, registra tempi e materiali, gestisce il magazzino materiali | Strumento tempi, strumento magazzino, comandi di coda della macchina | L'avvio della lavorazione è sempre manuale e presidiato |
+| **Amministrazione** | Prepara link di pagamento, registra incassi, prepara le schede per la fattura, registra le spese con lo scontrino, propone aggiornamenti di listino | Strumento amministrazione | Emissione delle fatture e ogni rimborso sono fatti a mano |
+| **Ricerca prodotti** | Esegue ricerche periodiche di mercato con un rapporto strutturato; propone idee di prodotti nuovi da validare | Strumento di ricerca con tetto di spesa per ciclo | Nessuna pubblicazione. Le proposte sono proposte, non ordini |
+
+## Come lavora un agente
+
+1. Riceve un'attività (o un messaggio) e legge il contesto: commenti precedenti, documenti di riferimento, stato del gestionale.
+2. Se mancano dati indispensabili, chiede **tutto ciò che manca in un solo messaggio**, con proposte concrete ("come l'ultima volta?") invece di domande aperte.
+3. Esegue le azioni tramite gli strumenti, mai con accesso diretto al database.
+4. Lascia traccia: ogni azione rilevante produce un commento o un campo aggiornato.
+5. Se un'azione è irreversibile o ha conseguenze esterne, si ferma e chiede conferma.
+
+## Regole comuni a tutti gli agenti
+
+- Non inventano dati mancanti: chiedono.
+- Non usano parametri tecnici non verificati; i profili di lavorazione sono documenti approvati.
+- Non scrivono segreti, chiavi o dati personali nei commenti, nei documenti o nei nomi dei file.
+- Non pubblicano, non inviano messaggi a clienti e non spendono denaro senza un'approvazione esplicita.
+- Quando un'attività è di sistema (non di lavoro), è creata **senza assegnatario**, per evitare riattivazioni involontarie.
+
+## Due modelli di lavoro
+
+- **Agenti "rivolti alla persona"** (segretaria, accoglienza, amministrazione): modello più capace, perché il tono, la precisione e il ragionamento sui casi ambigui contano di più del costo per richiesta.
+- **Agenti "di esecuzione"** (laboratorio, ricerca): modello più economico per compiti ripetitivi e ben definiti, con output strutturato.
+
+La scelta del modello per ruolo è documentata e confrontata con prove A/B su casi reali giudicati dalle persone coinvolte.
