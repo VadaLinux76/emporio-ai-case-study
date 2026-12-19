@@ -18,6 +18,17 @@ Le fasi sono in ordine di dipendenza. Ogni fase si chiude solo con un collaudo s
 | **Marketing** | Fotoreportage e bozze di contenuti con coda di approvazione e pubblicazione programmata | Un contenuto approvato e programmato una sola volta |
 | **Ottimizzazione basata sui dati** | Stime di tempo da storico reale, analisi degli scarti, confronto controllato tra modelli sugli stessi compiti | Riduzione misurata dei passaggi manuali e scarto tra previsto ed effettivo in calo |
 
+## Prossimi passi (prossimi giorni)
+
+Quattro aree da completare subito dopo il consolidamento del flusso ordini. Stato verificato sul server.
+
+| # | Area | Stato verificato | Obiettivo | Criterio di chiusura |
+|---|---|---|---|---|
+| 1 | **Marketing e social con Zernio** | Non integrato | Coda di contenuti approvati e pubblicazione programmata sui canali social | Un contenuto passa da bozza ad approvazione e viene programmato una sola volta |
+| 2 | **Sito web con WordPress** | Installato e attivo in locale; una pagina pubblicata, nessun articolo pubblicato | Sito vetrina online con HTTPS, contenuti e contatti | Sito raggiungibile dal web pubblico con dominio e HTTPS |
+| 3 | **E-commerce con PrestaShop** | Installato e attivo in locale; il catalogo contiene ancora i dati di esempio del software | Vetrina prodotti reale con prezzi, opzioni di personalizzazione e pagamenti | Primo prodotto pubblicato una sola volta, coerente con il gestionale |
+| 4 | **Web radio e video per i social** | Non avviata | Contenuti audio e video per promuovere il laboratorio sui social | Primo contenuto video e audio pubblicato tramite il canale approvato |
+
 ## Come misurare il valore
 
 Indicatori che il progetto si propone di misurare su dati reali, senza valori target inventati:
