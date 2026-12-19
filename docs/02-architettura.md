@@ -55,7 +55,7 @@ Il sistema è organizzato in sei livelli. Ogni livello ha una responsabilità ch
 - **Gestionale** (Odoo 20 su PostgreSQL): riferimento per clienti, ordini, fatture, magazzino. Gli agenti usano un utente dedicato con permessi limitati.
 - **Archivio documenti** (Nextcloud): grafiche, documenti di progetto, conoscenza condivisa. Struttura con cartelle separate per dati operativi e per materiale riutilizzabile.
 - **Provider di pagamento** e **API di analisi**: integrazioni via API con chiavi in file protetti.
-- **Sito e e-commerce** (WordPress, PrestaShop): oggi in configurazione; la pubblicazione automatica è in roadmap.
+- **Sito ed e-commerce** (WordPress e PrestaShop): entrambi attivi solo in locale. La [roadmap](08-roadmap.md) prevede la messa online tramite Cloudflare. La pubblicazione automatica dei contenuti è un passaggio separato.
 - **Database operativi** (SQLite): tempi di macchina, incassi, ricerche. Copiati ogni notte.
 
 ## Infrastruttura

@@ -25,8 +25,8 @@ Quattro aree da completare subito dopo il consolidamento del flusso ordini. Stat
 | # | Area | Stato verificato | Obiettivo | Criterio di chiusura |
 |---|---|---|---|---|
 | 1 | **Marketing e social con Zernio** | Non integrato | Coda di contenuti approvati e pubblicazione programmata sui canali social | Un contenuto passa da bozza ad approvazione e viene programmato una sola volta |
-| 2 | **Sito web con WordPress** | Installato e attivo in locale; una pagina pubblicata, nessun articolo pubblicato | Sito vetrina online con HTTPS, contenuti e contatti | Sito raggiungibile dal web pubblico con dominio e HTTPS |
-| 3 | **E-commerce con PrestaShop** | Installato e attivo in locale; il catalogo contiene ancora i dati di esempio del software | Vetrina prodotti reale con prezzi, opzioni di personalizzazione e pagamenti | Primo prodotto pubblicato una sola volta, coerente con il gestionale |
+| 2 | **Sito web con WordPress** | Attivo solo in locale, non ancora pubblico | Completare le pagine del laboratorio e pubblicare il sito tramite Cloudflare | Pagine e contatti raggiungibili dall’esterno in HTTPS |
+| 3 | **E-commerce con PrestaShop** | Attivo solo in locale, non ancora pubblico. Catalogo dimostrativo | Sostituire gli articoli di esempio con prodotti e opzioni di personalizzazione, poi pubblicare il negozio tramite Cloudflare | Vetrina raggiungibile dall’esterno in HTTPS, con un primo prodotto coerente con il gestionale e senza articoli demo |
 | 4 | **Web radio e video per i social** | Non avviata | Contenuti audio e video per promuovere il laboratorio sui social | Primo contenuto video e audio pubblicato tramite il canale approvato |
 
 ## Come misurare il valore
