@@ -25,8 +25,8 @@ Quattro aree da completare subito dopo il consolidamento del flusso ordini. Stat
 | # | Area | Stato verificato | Obiettivo | Criterio di chiusura |
 |---|---|---|---|---|
 | 1 | **Marketing e social con Zernio** | Non integrato | Coda di contenuti approvati e pubblicazione programmata sui canali social | Un contenuto passa da bozza ad approvazione e viene programmato una sola volta |
-| 2 | **Sito web con WordPress** | Attivo solo in locale, non ancora pubblico | Completare le pagine del laboratorio e pubblicare il sito tramite Cloudflare | Pagine e contatti raggiungibili dall’esterno in HTTPS |
-| 3 | **E-commerce con PrestaShop** | Attivo solo in locale, non ancora pubblico. Catalogo dimostrativo | Sostituire gli articoli di esempio con prodotti e opzioni di personalizzazione, poi pubblicare il negozio tramite Cloudflare | Vetrina raggiungibile dall’esterno in HTTPS, con un primo prodotto coerente con il gestionale e senza articoli demo |
+| 2 | **Sito web con WordPress** | [Pagina temporanea del sito](https://www.emporiodelleoccasioni.it) | Sostituire la pagina di prossima apertura con il sito del laboratorio | Il sito presenta le lavorazioni e offre un modo per contattare il laboratorio |
+| 3 | **E-commerce con PrestaShop** | [Pagina temporanea dello shop](https://shop.emporiodelleoccasioni.it). Catalogo in preparazione, ordini non ancora disponibili | Pubblicare il catalogo con le opzioni di personalizzazione | Il primo prodotto personalizzabile è ordinabile e corrisponde alla scheda del gestionale |
 | 4 | **Web radio e video per i social** | Non avviata | Contenuti audio e video per promuovere il laboratorio sui social | Primo contenuto video e audio pubblicato tramite il canale approvato |
 
 ## Come misurare il valore

@@ -55,12 +55,12 @@ Il sistema è organizzato in sei livelli. Ogni livello ha una responsabilità ch
 - **Gestionale** (Odoo 20 su PostgreSQL): riferimento per clienti, ordini, fatture, magazzino. Gli agenti usano un utente dedicato con permessi limitati.
 - **Archivio documenti** (Nextcloud): grafiche, documenti di progetto, conoscenza condivisa. Struttura con cartelle separate per dati operativi e per materiale riutilizzabile.
 - **Provider di pagamento** e **API di analisi**: integrazioni via API con chiavi in file protetti.
-- **Sito ed e-commerce** (WordPress e PrestaShop): entrambi attivi solo in locale. La [roadmap](08-roadmap.md) prevede la messa online tramite Cloudflare. La pubblicazione automatica dei contenuti è un passaggio separato.
+- **Sito ed e-commerce** (WordPress e PrestaShop): gli indirizzi del [sito](https://www.emporiodelleoccasioni.it) e dello [shop](https://shop.emporiodelleoccasioni.it) mostrano pagine temporanee. La [roadmap](08-roadmap.md) distingue l’apertura del negozio dalla pubblicazione automatica dei contenuti.
 - **Database operativi** (SQLite): tempi di macchina, incassi, ricerche. Copiati ogni notte.
 
 ## Infrastruttura
 
-- Server locale Linux con Docker. I servizi web sono accessibili solo dalla rete locale o da una rete privata.
+- Server locale Linux con Docker. Le pagine temporanee del sito e dello shop sono pubbliche. L’accesso ai servizi interni resta separato.
 - Stack Docker separati per applicazione, con volumi nominati per i dati e file di configurazione dedicati.
 - Backup notturno automatico (dump, archivi, storico), con una procedura di ripristino da collaudare.
 - Avvio automatico dei servizi e dell'orchestratore al riavvio del server.

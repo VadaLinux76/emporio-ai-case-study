@@ -2,6 +2,10 @@
 
 ![Laboratorio artigianale Emporio Delle Occasioni](docs/img/copertina.jpg)
 
+**Pagine temporanee di Emporio Delle Occasioni** · [Sito web](https://www.emporiodelleoccasioni.it) · [Shop](https://shop.emporiodelleoccasioni.it)
+
+Il sito e lo shop sono in preparazione. Lo shop non accetta ancora ordini.
+
 **[Scarica la sintesi tecnica (PDF, 7 pagine)](https://github.com/VadaLinux76/emporio-ai-case-study/raw/refs/heads/main/docs/Emporio-Delle-Occasioni-AI-sintesi.pdf)** · [Leggi su GitHub](docs/Emporio-Delle-Occasioni-AI-sintesi.pdf)
 
 Questo repository documenta, in forma tecnica, un sistema reale che usa agenti di intelligenza artificiale per automatizzare parte dei processi di una piccola azienda artigianale: oggetti personalizzati realizzati con una **Snapmaker Artisan 3 in 1** (laser, CNC e stampa 3D, con un modulo alla volta), venduti su ordinazione.
