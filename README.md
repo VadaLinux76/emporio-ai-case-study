@@ -2,6 +2,8 @@
 
 ![Laboratorio artigianale Emporio Delle Occasioni](docs/img/copertina.jpg)
 
+**[Scarica la sintesi tecnica (PDF, 7 pagine)](https://github.com/VadaLinux76/emporio-ai-case-study/raw/refs/heads/main/docs/Emporio-Delle-Occasioni-AI-sintesi.pdf)** · [Leggi su GitHub](docs/Emporio-Delle-Occasioni-AI-sintesi.pdf)
+
 Questo repository documenta, in forma tecnica, un sistema reale che usa agenti di intelligenza artificiale per automatizzare parte dei processi di una piccola azienda artigianale: oggetti personalizzati realizzati con una macchina laser / CNC / stampa 3D, venduti su ordinazione.
 
 L'obiettivo non è "sostituire le persone con l'AI", ma mostrare come un sistema di agenti coordinati possa:
@@ -42,3 +44,8 @@ python3 -m unittest test_stati_commessa -v
 ## Stato
 
 Sistema in esercizio dal 18 dicembre 2026, con modifiche documentate e collaudate su copie degli agenti prima di toccare quelli in uso. Alcune integrazioni (pagamenti completi, gestionale a commessa, produzione assistita) sono ancora in roadmap e sono indicate come tali.
+
+## Licenza
+
+- **Codice** in `esempi/`: [Apache License 2.0](LICENSE). Vedi [NOTICE](NOTICE).
+- **Documentazione**, README e PDF di sintesi: [Creative Commons Attribuzione-NoDerivati 4.0](LICENSE-DOCS). Il PDF si può scaricare e condividere, citando autore e repository, ma non modificare.
