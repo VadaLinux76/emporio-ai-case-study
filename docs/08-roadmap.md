@@ -29,6 +29,28 @@ Quattro aree da completare subito dopo il consolidamento del flusso ordini. Stat
 | 3 | **E-commerce con PrestaShop** | [Pagina temporanea dello shop](https://shop.emporiodelleoccasioni.it). Catalogo in preparazione, ordini non ancora disponibili | Pubblicare il catalogo con le opzioni di personalizzazione | Il primo prodotto personalizzabile è ordinabile e corrisponde alla scheda del gestionale |
 | 4 | **Web radio e video per i social** | Non avviata | Contenuti audio e video per promuovere il laboratorio sui social | Primo contenuto video e audio pubblicato tramite il canale approvato |
 
+## Cose da fare prima di aprire il negozio
+
+Stato al 19/12/2026. Il lavoro è affidato a un agente di sviluppo (Hermes) che lavora con il titolare. L'agente prepara; il titolare decide, inserisce credenziali e dati aziendali, e apre.
+
+| # | Attività | Prepara l'agente | Decide o inserisce il titolare |
+|---|---|---|---|
+| 1 | **Email del negozio** | Record DNS da creare per ricevere posta e per l'autenticazione dei messaggi (SPF, DKIM, DMARC); prova di invio | Indirizzo, record su Cloudflare, credenziali SMTP |
+| 2 | **Pagine legali e informative** | Bozze di condizioni di vendita, recesso (escluso per i prodotti personalizzati), garanzia, privacy, cookie, spedizioni, chi siamo, con le fonti normative | Dati aziendali, approvazione, controllo di un professionista |
+| 3 | **Categorie** | Proposta di albero basata sui prodotti veri e sulle ricerche di mercato; creazione dopo l'approvazione | Approvazione |
+| 4 | **Spedizioni** | Modulo dell'aggregatore di spedizioni da fonte ufficiale, misure dei pacchi, ritiro in laboratorio, disattivazione dei corrieri di esempio | Account e chiave API del servizio |
+| 5 | **Pagamenti** | Disattivazione dei metodi inutili, testi, ordini di prova in modalità test, poi annullati | Scelta dei metodi, account, chiavi, IBAN |
+| 6 | **Rifiniture e primi prodotti** | Logo, favicon, banner cookie, email in italiano; primi prodotti creati disattivati e coerenti con il gestionale | Controllo e attivazione |
+| 7 | **Apertura** | Lista di controllo finale e un ordine di prova completo | Decisione e rimozione della pagina "coming soon" |
+
+Il sito segue la stessa strada: le pagine del laboratorio sono preparate in bozza dall'agente e pubblicate dal titolare.
+
+Regole del lavoro:
+- ogni modifica al database è preceduta da un backup;
+- gli script hanno sempre una prova a vuoto prima dell'esecuzione;
+- i moduli si installano solo da fonti ufficiali e dopo l'approvazione del titolare;
+- l'agente non vede né scrive password, chiavi o coordinate bancarie.
+
 ## Come misurare il valore
 
 Indicatori che il progetto si propone di misurare su dati reali, senza valori target inventati:
