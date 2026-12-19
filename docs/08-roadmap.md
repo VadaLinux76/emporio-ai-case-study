@@ -20,7 +20,7 @@ Le fasi sono in ordine di dipendenza. Ogni fase si chiude solo con un collaudo s
 
 ## Prossimi passi (prossimi giorni)
 
-Quattro aree da completare subito dopo il consolidamento del flusso ordini. Stato verificato sul server.
+Aree da completare subito dopo il consolidamento del flusso ordini. Stato verificato sul server.
 
 | # | Area | Stato verificato | Obiettivo | Criterio di chiusura |
 |---|---|---|---|---|
@@ -28,6 +28,7 @@ Quattro aree da completare subito dopo il consolidamento del flusso ordini. Stat
 | 2 | **Sito web con WordPress** | [Pagina temporanea del sito](https://www.emporiodelleoccasioni.it) | Sostituire la pagina di prossima apertura con il sito del laboratorio | Il sito presenta le lavorazioni e offre un modo per contattare il laboratorio |
 | 3 | **E-commerce con PrestaShop** | [Pagina temporanea dello shop](https://shop.emporiodelleoccasioni.it). Catalogo in preparazione, ordini non ancora disponibili | Pubblicare il catalogo con le opzioni di personalizzazione | Il primo prodotto personalizzabile è ordinabile e corrisponde alla scheda del gestionale |
 | 4 | **Web radio e video per i social** | Non avviata | Contenuti audio e video per promuovere il laboratorio sui social | Primo contenuto video e audio pubblicato tramite il canale approvato |
+| 5 | **Ricerca di mercato in abbonamento** | Dal 24/12/2026 piano annuale del servizio di analisi del marketplace, al posto del solo credito a consumo. Il piano comprende una quota mensile di ricerche, usabile solo tramite MCP | L'agente di ricerca passa all'MCP e consuma prima la quota compresa. Il credito prepagato resta come riserva, con un tetto. Una ricerca "di fine ciclo" il giorno prima del rinnovo usa la quota avanzata | La quota mensile è usata quasi tutta, la spesa extra resta sotto il tetto e ogni rapporto riporta quota usata e residua |
 
 ## Cose da fare prima di aprire il negozio
 

@@ -8,7 +8,7 @@ Cinque agenti, ciascuno con un dominio, un set di strumenti e punti di controllo
 | **Accoglienza ordini** | Crea cliente e ordine nel gestionale, archivia le grafiche di riferimento, prepara l'anteprima, formula le domande in un solo messaggio, scrive l'ordine di lavoro | Strumento ordini, strumento anteprima | L'approvazione dell'anteprima da parte della responsabile commerciale |
 | **Laboratorio** | Scrive la scheda tecnica, organizza la coda per modulo, registra tempi e materiali, gestisce il magazzino materiali | Strumento tempi, strumento magazzino, comandi di coda della macchina | L'avvio della lavorazione è sempre manuale e presidiato |
 | **Amministrazione** | Prepara link di pagamento, registra incassi, prepara le schede per la fattura, registra le spese con lo scontrino, propone aggiornamenti di listino | Strumento amministrazione | Emissione delle fatture e ogni rimborso sono fatti a mano |
-| **Ricerca prodotti** | Esegue ricerche periodiche di mercato con un rapporto strutturato; propone idee di prodotti nuovi da validare | Strumento di ricerca con tetto di spesa per ciclo | Nessuna pubblicazione. Le proposte sono proposte, non ordini |
+| **Ricerca prodotti** | Esegue ricerche periodiche di mercato con un rapporto strutturato; propone idee di prodotti nuovi da validare | Strumento di ricerca con tetto di spesa per ciclo; dal 24/12/2026 anche il server MCP del servizio di analisi, con la quota mensile del piano | Nessuna pubblicazione. Le proposte sono proposte, non ordini |
 
 ## Come lavora un agente
 

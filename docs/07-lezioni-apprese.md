@@ -50,6 +50,14 @@ In una prima versione i rifiuti arrivavano all'agente come un generico "errore n
 Spostando il dominio al nuovo DNS sono stati copiati anche i record del vecchio registrar, che puntavano alla pagina di parcheggio. Per questo il collegamento al tunnel non veniva creato, e il sito mostrava ancora il "dominio parcheggiato". La diagnosi è venuta dal confronto tra la configurazione attiva del tunnel, letta sul server, e la risposta pubblica del dominio.
 *Conseguenza:* dopo ogni migrazione DNS si controlla cosa risponde davvero il dominio, non solo che la configurazione sia salvata.
 
+### Stesso servizio, due canali, due modi di pagare
+Il servizio di analisi del marketplace offre due accessi agli stessi dati: un'API con chiavi di un'applicazione e un server MCP con accesso tramite login. Hanno gli stessi prezzi per dato, ma la quota mensile compresa nell'abbonamento vale solo per l'MCP. Un agente costruito sull'API avrebbe continuato a pagare a consumo anche con l'abbonamento attivo.
+*Conseguenza:* prima di cambiare piano si legge da quale canale viene scalata ogni voce, e l'agente usa il canale che consuma per primo ciò che è già pagato.
+
+### Una quota che non si accumula va pianificata
+La quota mensile si azzera al rinnovo: quello che avanza si perde. Per questo è stata aggiunta una ricerca programmata il giorno prima del rinnovo, che usa il residuo su compiti già in lista (parole chiave degli annunci, feste in arrivo, prodotti da riverificare). Quando un server MCP è globale, tutti gli agenti ne vedono gli strumenti: l'uso è riservato all'agente di ricerca, e gli strumenti che cancellano o cambiano impostazioni vengono disattivati.
+*Conseguenza:* ogni risorsa a quota ha un responsabile, un tetto e un momento previsto per usare il residuo.
+
 ## Processo di sviluppo
 
 ### Collaudo su copie
