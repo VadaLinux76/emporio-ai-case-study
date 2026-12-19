@@ -2,7 +2,7 @@
 
 ## Il contesto
 
-Un'azienda artigianale che produce oggetti personalizzati su ordinazione. La produzione avviene con una macchina multifunzione (incisione laser, fresatura CNC, stampa 3D) che monta un modulo alla volta. Gli ordini arrivano da messaggi liberi, spesso a voce, con grafiche di riferimento, testi da incidere e richieste di modifica.
+Un'azienda artigianale che produce oggetti personalizzati su ordinazione. La produzione avviene con una **Snapmaker Artisan 3 in 1**, una macchina con tre moduli intercambiabili (laser, CNC e stampa 3D); ne è montato uno alla volta. Gli ordini arrivano da messaggi liberi, spesso a voce, con grafiche di riferimento, testi da incidere e richieste di modifica.
 
 Prima del sistema, il lavoro era tutto manuale:
 

@@ -4,7 +4,7 @@ Caso di studio su come collegare un sistema AI a un macchinario senza dargli il 
 
 ## Il problema
 
-Il software del costruttore (Luban per la Snapmaker Artisan) genera i file di lavorazione e invia i lavori alla macchina. Non registra però la fine del lavoro, non archivia i file in modo strutturato e non lascia tracce utili per le stime future.
+Il software del costruttore (Luban, per la Snapmaker Artisan 3 in 1) genera i file di lavorazione e invia i lavori alla macchina. Non registra però la fine del lavoro, non archivia i file in modo strutturato e non lascia tracce utili per le stime future.
 
 ## La soluzione in fase 1: solo osservazione
 
