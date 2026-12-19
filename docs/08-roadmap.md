@@ -18,6 +18,14 @@ Le fasi sono in ordine di dipendenza. Ogni fase si chiude solo con un collaudo s
 | **Marketing** | Fotoreportage e bozze di contenuti con coda di approvazione e pubblicazione programmata | Un contenuto approvato e programmato una sola volta |
 | **Ottimizzazione basata sui dati** | Stime di tempo da storico reale, analisi degli scarti, confronto controllato tra modelli sugli stessi compiti | Riduzione misurata dei passaggi manuali e scarto tra previsto ed effettivo in calo |
 
+## Strategia commerciale (dal 19/12/2026)
+
+- **Il canale principale è il negozio online dell'azienda**, per clienti italiani e della zona, insieme al gruppo di messaggistica in cui oggi arrivano le richieste. Il marketplace internazionale resta chiuso per ora.
+- **Il marketplace serve come fonte di dati.** Tramite il servizio di analisi in abbonamento si vede quali tipi di prodotto vendono nel mondo, a che prezzo, in che stagione e con quali caratteristiche.
+- **I dati del marketplace sono internazionali e in inglese.** Dicono che cosa funziona, non quanti clienti italiani lo cercano. Ogni idea si conferma quindi sul mercato locale prima di produrla: con un sondaggio nel gruppo dei clienti e, quando disponibili, con i volumi di ricerca in italiano.
+- **Il risultato della ricerca è una scheda per il negozio**: nome, descrizione e prezzo IVA inclusa in italiano, categoria e stagione. Dopo l'approvazione del titolare, l'agente la crea come prodotto disattivato.
+- **Prodotti senza macchina.** È in preparazione una prova con un servizio di stampa su richiesta (poster, biglietti, stampe) usando grafiche proprie, con al massimo tre prodotti e una spesa contenuta. In questa fase gli ordini si passano a mano al fornitore, e il collegamento con il gestionale si valuta dopo la prova.
+
 ## Prossimi passi (prossimi giorni)
 
 Aree da completare subito dopo il consolidamento del flusso ordini. Stato verificato sul server.
@@ -26,9 +34,9 @@ Aree da completare subito dopo il consolidamento del flusso ordini. Stato verifi
 |---|---|---|---|---|
 | 1 | **Marketing e social con Zernio** | Non integrato | Coda di contenuti approvati e pubblicazione programmata sui canali social | Un contenuto passa da bozza ad approvazione e viene programmato una sola volta |
 | 2 | **Sito web con WordPress** | [Pagina temporanea del sito](https://www.emporiodelleoccasioni.it) | Sostituire la pagina di prossima apertura con il sito del laboratorio | Il sito presenta le lavorazioni e offre un modo per contattare il laboratorio |
-| 3 | **E-commerce con PrestaShop** | [Pagina temporanea dello shop](https://shop.emporiodelleoccasioni.it). Catalogo in preparazione, ordini non ancora disponibili | Pubblicare il catalogo con le opzioni di personalizzazione | Il primo prodotto personalizzabile è ordinabile e corrisponde alla scheda del gestionale |
+| 3 | **E-commerce con PrestaShop** | [Pagina temporanea dello shop](https://shop.emporiodelleoccasioni.it). Catalogo in preparazione, ordini non ancora disponibili | Pubblicare il catalogo con le opzioni di personalizzazione; le prime schede nascono dalla ricerca di mercato confermata sul mercato locale, più una prova di prodotti stampati su richiesta | Il primo prodotto personalizzabile è ordinabile e corrisponde alla scheda del gestionale |
 | 4 | **Web radio e video per i social** | Non avviata | Contenuti audio e video per promuovere il laboratorio sui social | Primo contenuto video e audio pubblicato tramite il canale approvato |
-| 5 | **Ricerca di mercato in abbonamento** | Dal 24/12/2026 piano annuale del servizio di analisi del marketplace, al posto del solo credito a consumo. Il piano comprende una quota mensile di ricerche, usabile solo tramite MCP | L'agente di ricerca passa all'MCP e consuma prima la quota compresa. Il credito prepagato resta come riserva, con un tetto. Una ricerca "di fine ciclo" il giorno prima del rinnovo usa la quota avanzata | La quota mensile è usata quasi tutta, la spesa extra resta sotto il tetto e ogni rapporto riporta quota usata e residua |
+| 5 | **Ricerca di mercato in abbonamento** | Dal 24/12/2026 piano annuale del servizio di analisi del marketplace, al posto del solo credito a consumo. Il piano comprende una quota mensile di ricerche, usabile solo tramite MCP | Usare i dati del marketplace per riempire il negozio proprio, non per vendere sul marketplace. L'agente di ricerca passa all'MCP e consuma prima la quota compresa. Il credito prepagato resta come riserva, con un tetto. Una ricerca "di fine ciclo" il giorno prima del rinnovo usa la quota avanzata | La quota mensile è usata quasi tutta, la spesa extra resta sotto il tetto e ogni rapporto riporta quota usata e residua |
 
 ## Cose da fare prima di aprire il negozio
 

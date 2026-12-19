@@ -58,6 +58,10 @@ Il servizio di analisi del marketplace offre due accessi agli stessi dati: un'AP
 La quota mensile si azzera al rinnovo: quello che avanza si perde. Per questo è stata aggiunta una ricerca programmata il giorno prima del rinnovo, che usa il residuo su compiti già in lista (parole chiave degli annunci, feste in arrivo, prodotti da riverificare). Quando un server MCP è globale, tutti gli agenti ne vedono gli strumenti: l'uso è riservato all'agente di ricerca, e gli strumenti che cancellano o cambiano impostazioni vengono disattivati.
 *Conseguenza:* ogni risorsa a quota ha un responsabile, un tetto e un momento previsto per usare il residuo.
 
+### I dati di un marketplace internazionale non sono la domanda locale
+La prima ricerca ha mostrato che i termini in italiano sul marketplace hanno volumi quasi nulli, mentre gli stessi prodotti descritti in inglese vendono nel mondo. I dati restano utili per capire quali tipi di prodotto, fasce di prezzo e stagioni funzionano. Non bastano però a decidere cosa produrre per clienti italiani.
+*Conseguenza:* la ricerca all'estero propone, il mercato locale conferma. Ogni scheda del negozio passa da entrambi i controlli.
+
 ## Processo di sviluppo
 
 ### Collaudo su copie
