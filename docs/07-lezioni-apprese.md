@@ -87,6 +87,10 @@ Il prompt di passaggio di manutenzione è una procedura: cosa leggere, cosa non 
 ### I numeri nelle risposte li scrive il codice
 Un modello economico ha riportato in un commento numeri diversi da quelli calcolati dallo strumento. Il testo che contiene numeri ora lo genera lo strumento. Dettagli nel [capitolo 9](09-convertitore-laser.md).
 
+### Un'interfaccia si collauda usandola
+
+Lo Studio a crediti superava i test automatici, ma la prima prova nel browser ha trovato tre errori: inizializzazione della lavagna, accesso al database da più thread, un campo del report di tipo inatteso. Dettagli nel [capitolo 10](10-studio-laser.md).
+
 ## Dati
 
 ### La conoscenza sta nei documenti, non nel modello

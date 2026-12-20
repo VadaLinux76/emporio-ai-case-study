@@ -29,7 +29,10 @@ Sei agenti, ciascuno con un dominio, un set di strumenti e punti di controllo um
 
 ## Due modelli di lavoro
 
-- **Agenti "rivolti alla persona"** (segretaria, accoglienza, amministrazione): modello più capace, perché il tono, la precisione e il ragionamento sui casi ambigui contano di più del costo per richiesta.
-- **Agenti "di esecuzione"** (laboratorio, ricerca, grafica laser): modello più economico per compiti ripetitivi e ben definiti, con output strutturato.
+Fino al 19/12/2026 il modello si sceglieva per ruolo:
+- gli agenti **rivolti alla persona** (segretaria, accoglienza, amministrazione) usavano un modello più capace, perché tono, precisione e casi ambigui contano più del costo;
+- gli agenti **di esecuzione** (laboratorio, ricerca, grafica laser) usavano un modello più economico per compiti ben definiti.
 
-La scelta del modello per ruolo è documentata e confrontata con prove A/B su casi reali giudicati dalle persone coinvolte.
+La scelta era confrontata con prove A/B su casi reali.
+
+**Dal 20/12/2026** tutti gli agenti usano lo stesso instradamento del proxy interno, pensato per il lavoro tecnico. È il proxy a scegliere il modello di volta in volta. Il cambio è stato provato prima su una copia di un agente. Il compromesso è dichiarato: si guadagna in semplicità e si perde il controllo del modello esatto. Per questo tono e precisione degli agenti rivolti alle persone vanno ricontrollati al primo uso reale.

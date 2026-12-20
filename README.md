@@ -8,7 +8,7 @@ Il sito e lo shop sono in preparazione. Lo shop non accetta ancora ordini.
 
 **Strumento gratuito:** [rast2vector](https://rast2vector.emporiodelleoccasioni.it) trasforma un disegno PNG o JPG in file a linea singola per il laser (SVG e DXF, taglio e incisione separati). Come funziona: [docs/09-convertitore-laser.md](docs/09-convertitore-laser.md).
 
-**[Scarica la sintesi tecnica (PDF, 7 pagine)](https://github.com/VadaLinux76/emporio-ai-case-study/raw/refs/heads/main/docs/Emporio-Delle-Occasioni-AI-sintesi.pdf)** · [Leggi su GitHub](docs/Emporio-Delle-Occasioni-AI-sintesi.pdf)
+**[Scarica la sintesi tecnica (PDF, 8 pagine)](https://github.com/VadaLinux76/emporio-ai-case-study/raw/refs/heads/main/docs/Emporio-Delle-Occasioni-AI-sintesi.pdf)** · [Leggi su GitHub](docs/Emporio-Delle-Occasioni-AI-sintesi.pdf)
 
 Questo repository documenta, in forma tecnica, un sistema reale che usa agenti di intelligenza artificiale per automatizzare parte dei processi di una piccola azienda artigianale: oggetti personalizzati realizzati con una **Snapmaker Artisan 3 in 1** (laser, CNC e stampa 3D, con un modulo alla volta), venduti su ordinazione.
 
@@ -34,6 +34,7 @@ L'obiettivo non è "sostituire le persone con l'AI", ma mostrare come un sistema
 | [docs/07-lezioni-apprese.md](docs/07-lezioni-apprese.md) | Problemi reali incontrati e come sono stati risolti |
 | [docs/08-roadmap.md](docs/08-roadmap.md) | Dove può arrivare il sistema e limiti attuali |
 | [docs/09-convertitore-laser.md](docs/09-convertitore-laser.md) | Da disegno a file a linea singola per il laser: agente dedicato e pagina pubblica protetta |
+| [docs/10-studio-laser.md](docs/10-studio-laser.md) | Area clienti a crediti: progettare con AI, lavagna o immagine, produrre su appuntamento (in prova) |
 
 ## Esempio eseguibile
 
