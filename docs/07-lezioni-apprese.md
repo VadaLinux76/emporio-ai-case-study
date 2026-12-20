@@ -84,6 +84,9 @@ Durante un aggiornamento della documentazione, un altro agente stava modificando
 ### Procedure scritte per essere eseguite da un agente
 Il prompt di passaggio di manutenzione è una procedura: cosa leggere, cosa non toccare, come collaudare, come documentare. Rende la manutenzione ripetibile anche se cambia l'agente che la esegue.
 
+### I numeri nelle risposte li scrive il codice
+Un modello economico ha riportato in un commento numeri diversi da quelli calcolati dallo strumento. Il testo che contiene numeri ora lo genera lo strumento. Dettagli nel [capitolo 9](09-convertitore-laser.md).
+
 ## Dati
 
 ### La conoscenza sta nei documenti, non nel modello

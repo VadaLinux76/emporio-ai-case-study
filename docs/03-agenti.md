@@ -1,6 +1,6 @@
 # 3. Gli agenti
 
-Cinque agenti, ciascuno con un dominio, un set di strumenti e punti di controllo umani espliciti.
+Sei agenti, ciascuno con un dominio, un set di strumenti e punti di controllo umani espliciti.
 
 | Agente | Ruolo | Strumenti | Cosa richiede una persona |
 |---|---|---|---|
@@ -9,6 +9,7 @@ Cinque agenti, ciascuno con un dominio, un set di strumenti e punti di controllo
 | **Laboratorio** | Scrive la scheda tecnica, organizza la coda per modulo, registra tempi e materiali, gestisce il magazzino materiali | Strumento tempi, strumento magazzino, comandi di coda della macchina | L'avvio della lavorazione è sempre manuale e presidiato |
 | **Amministrazione** | Prepara link di pagamento, registra incassi, prepara le schede per la fattura, registra le spese con lo scontrino, propone aggiornamenti di listino | Strumento amministrazione | Emissione delle fatture e ogni rimborso sono fatti a mano |
 | **Ricerca prodotti** | Esegue ricerche periodiche di mercato con un rapporto strutturato; propone prodotti per il negozio proprio, con scheda in italiano e prezzo, da confermare sul mercato locale | Strumento di ricerca con tetto di spesa per ciclo; dal 24/12/2026 anche il server MCP del servizio di analisi, con la quota mensile del piano | Nessuna pubblicazione. Le proposte sono proposte, non ordini |
+| **Grafica laser** | Trasforma i disegni ricevuti in file a linea singola per il laser, con il taglio e l'incisione in file separati, l'anteprima e i punti da controllare | Convertitore laser (vedi [capitolo 9](09-convertitore-laser.md)); il testo della risposta lo genera lo strumento | Il controllo dell'anteprima prima di tagliare. Non invia nulla alla macchina |
 
 ## Come lavora un agente
 
@@ -29,6 +30,6 @@ Cinque agenti, ciascuno con un dominio, un set di strumenti e punti di controllo
 ## Due modelli di lavoro
 
 - **Agenti "rivolti alla persona"** (segretaria, accoglienza, amministrazione): modello più capace, perché il tono, la precisione e il ragionamento sui casi ambigui contano di più del costo per richiesta.
-- **Agenti "di esecuzione"** (laboratorio, ricerca): modello più economico per compiti ripetitivi e ben definiti, con output strutturato.
+- **Agenti "di esecuzione"** (laboratorio, ricerca, grafica laser): modello più economico per compiti ripetitivi e ben definiti, con output strutturato.
 
 La scelta del modello per ruolo è documentata e confrontata con prove A/B su casi reali giudicati dalle persone coinvolte.

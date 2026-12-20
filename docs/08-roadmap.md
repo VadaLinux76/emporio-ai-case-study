@@ -84,7 +84,7 @@ Dichiarati esplicitamente, perché sono parte del quadro:
 - **Canale WhatsApp non automatizzato**: la comunicazione con i clienti passa ancora da una persona. Un'integrazione ufficiale richiede verifiche del fornitore.
 - **Backup senza copia fuori sede** e con procedura di ripristino non ancora collaudata.
 - **Accesso amministrativo da completare** con una rete privata dedicata.
-- **Anteprima grafica indicativa**: il file di produzione in formato vettoriale è in sviluppo.
+- **Anteprima grafica indicativa**: per i disegni a linee il file di produzione vettoriale si ottiene con il convertitore laser ([capitolo 9](09-convertitore-laser.md)); per le anteprime generate da specifica è ancora in sviluppo.
 - **Dipendenza da fornitori di modelli**: l'inferenza è remota. Cambi di prezzo, disponibilità o comportamento dei modelli impattano il sistema.
 - **Macchina non integrata**: oggi l'osservatore legge soltanto; il controllo resta alla persona.
 

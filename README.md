@@ -6,6 +6,8 @@
 
 Il sito e lo shop sono in preparazione. Lo shop non accetta ancora ordini.
 
+**Strumento gratuito:** [rast2vector](https://rast2vector.emporiodelleoccasioni.it) trasforma un disegno PNG o JPG in file a linea singola per il laser (SVG e DXF, taglio e incisione separati). Come funziona: [docs/09-convertitore-laser.md](docs/09-convertitore-laser.md).
+
 **[Scarica la sintesi tecnica (PDF, 7 pagine)](https://github.com/VadaLinux76/emporio-ai-case-study/raw/refs/heads/main/docs/Emporio-Delle-Occasioni-AI-sintesi.pdf)** · [Leggi su GitHub](docs/Emporio-Delle-Occasioni-AI-sintesi.pdf)
 
 Questo repository documenta, in forma tecnica, un sistema reale che usa agenti di intelligenza artificiale per automatizzare parte dei processi di una piccola azienda artigianale: oggetti personalizzati realizzati con una **Snapmaker Artisan 3 in 1** (laser, CNC e stampa 3D, con un modulo alla volta), venduti su ordinazione.
@@ -25,12 +27,13 @@ L'obiettivo non è "sostituire le persone con l'AI", ma mostrare come un sistema
 |---|---|
 | [docs/01-panoramica.md](docs/01-panoramica.md) | Cosa fa il sistema oggi e con quali numeri |
 | [docs/02-architettura.md](docs/02-architettura.md) | Livelli del sistema e come dialogano |
-| [docs/03-agenti.md](docs/03-agenti.md) | I cinque agenti: ruolo, strumenti, punti di controllo umani |
+| [docs/03-agenti.md](docs/03-agenti.md) | I sei agenti: ruolo, strumenti, punti di controllo umani |
 | [docs/04-flusso-commessa.md](docs/04-flusso-commessa.md) | Il percorso di un ordine e gli stati della commessa |
 | [docs/05-governance.md](docs/05-governance.md) | Principi per far lavorare l'AI in sicurezza in azienda |
 | [docs/06-osservatore-macchina.md](docs/06-osservatore-macchina.md) | Lettura in sola lettura dello stato della macchina |
 | [docs/07-lezioni-apprese.md](docs/07-lezioni-apprese.md) | Problemi reali incontrati e come sono stati risolti |
 | [docs/08-roadmap.md](docs/08-roadmap.md) | Dove può arrivare il sistema e limiti attuali |
+| [docs/09-convertitore-laser.md](docs/09-convertitore-laser.md) | Da disegno a file a linea singola per il laser: agente dedicato e pagina pubblica protetta |
 
 ## Esempio eseguibile
 

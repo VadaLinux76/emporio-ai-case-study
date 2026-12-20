@@ -33,7 +33,7 @@ Prima del sistema, il lavoro era tutto manuale:
 
 | Indicatore | Valore |
 |---|---|
-| Agenti AI operativi | 5 (una segretaria, quattro esperti di dominio) |
+| Agenti AI operativi | 6 (una segretaria, cinque esperti di dominio) |
 | Strumenti deterministici per gli agenti | 8 programmi con output JSON; i file di codice sono protetti dalla modifica da parte degli agenti |
 | Servizi applicativi containerizzati | 4 (gestionale, orchestratore, sito, e-commerce) |
 | Modifiche al sistema documentate | Ciascuna con data, motivo, collaudo e punti da verificare al primo uso reale |
