@@ -122,6 +122,14 @@ Ogni fase si chiude con un collaudo e con l'ok del titolare prima della successi
   - **Prova nel browser:** la posizione scelta sulla pagina coincide al centesimo con l'ingombro del file prodotto, anche con il disegno ruotato. La stessa prova ha fatto correggere una tabella troppo larga.
 - **Cosa manca:** la prova del titolare. Prepara un lavoro vero dalla pagina, apre il file nel software del costruttore e confronta tempo e anteprima.
 
+### 21/12/2026: correzione del titolare e studio della fotocamera
+- **La correzione.** La pagina proponeva di partire da un pannello di legno da 3 mm. Il titolare ha corretto: il pezzo può essere uno qualsiasi dei materiali del database, con qualsiasi forma, una penna come un pannello, alto fino a 400 mm. Ora la pagina non presume niente: materiale e altezza del pezzo si scelgono ogni volta.
+- **Lo studio, fatto mentre la macchina lavorava** e quindi senza usarla: sorgente aperto del costruttore, registro del suo programma, manuale online, foto già salvate sul computer.
+  - La calibrazione della fotocamera vive nella macchina: un quadrato di 100 mm inciso su carta. Il programma del costruttore la legge e raddrizza la foto con una sola trasformazione prospettica.
+  - Confrontando la foto grezza con quella raddrizzata, che il programma lascia sul disco, si è ricostruita la calibrazione della macchina. Il raddrizzamento rifatto coincide con l'originale a meno della compressione JPEG.
+  - **Scoperta:** il registro mostra che tutte le foto sono state scattate nel "modo normale", adatto solo ai pezzi sottili, anche per un pezzo di 50 mm. Con un pezzo alto la foto lo mostra più grande e spostato. Il costruttore offre una compensazione che alza la fotocamera di quanto è alto il pezzo, esatta però solo fino a 90 mm.
+  - Per i pezzi più alti serve una misura (la distanza fra fotocamera e piano) da fare con il titolare presente.
+
 ## Lezioni
 
 - **Leggere prima di scrivere.** Il sorgente aperto del costruttore e i suoi stessi file di registro hanno dato protocollo, parametri e dati reali senza toccare la macchina.
@@ -130,3 +138,4 @@ Ogni fase si chiude con un collaudo e con l'ok del titolare prima della successi
 - **Rifare i conti dell'altro prima di correggerli.** Riprodurre esattamente la stima del costruttore dà una base certa; solo dopo si applica la correzione imparata dai tempi veri. Correggere a occhio una stima che non si sa ricalcolare non si può collaudare.
 - **Il collaudo migliore usa i lavori veri.** Ricostruire il disegno dai file già eseguiti e ripassarlo nel nuovo software confronta i due programmi sullo stesso lavoro, al centesimo di millimetro.
 - **Guardare come lavora davvero la persona.** Il piano prevedeva disegni vettoriali; i file del laboratorio hanno mostrato che si parte quasi sempre da immagini. Una pagina perfetta per i vettori sarebbe stata inutile per il lavoro di tutti i giorni.
+- **Le impostazioni predefinite sono decisioni.** Mettere "pannello di legno da 3 mm" come valore di partenza sembrava comodo, ma escludeva metà dei lavori veri. Dove l'errore costa (fuoco, urti), meglio chiedere ogni volta.
