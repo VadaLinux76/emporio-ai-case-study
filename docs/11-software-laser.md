@@ -34,7 +34,7 @@ Ogni fase si chiude con un collaudo e con l'ok del titolare prima della successi
 | Fase | Cosa | Dove si prova | Stato |
 |---|---|---|---|
 | L0 | Database dei materiali: preset del costruttore + valori usati davvero | solo computer | **completata il 21/12/2026** |
-| L1 | Percorsi, G-code compatibile, anteprima, tempo previsto, "guardiano" che rifiuta file pericolosi | solo computer | da fare |
+| L1 | Percorsi, G-code compatibile, anteprima, tempo previsto, "guardiano" che rifiuta file pericolosi | solo computer | **completata il 21/12/2026** (manca l'ok del titolare sull'anteprima) |
 | L2 | Pagina a colori stile LightBurn, piano 400 × 400 mm con la foto | solo computer | da fare |
 | L3 | Il file arriva alla macchina passando da Luban | computer + persona | da fare |
 | L4 | Il ponte si collega e **solo legge** (stato, moduli, sportello) | macchina ferma, persona presente | da fare |
@@ -74,8 +74,35 @@ Ogni fase si chiude con un collaudo e con l'ok del titolare prima della successi
   - proposta per il pioppo;
   - lettura dell'archivio vero: 80 percorsi da 11 lavori, nessuno senza velocità o potenza.
 
+### 21/12/2026: L1, dal disegno al G-code (solo computer)
+- **Cosa fa:** da un disegno SVG o DXF a colori produce quattro cose: il G-code nel formato che la macchina conosce, un'anteprima del piano, il tempo previsto e un resoconto. Per ogni colore:
+  - rosso = taglio, blu = incisione, come nei file del [convertitore](09-convertitore-laser.md);
+  - velocità e potenza arrivano dal database della fase L0;
+  - tre modi di lavorare, come nel software del costruttore: seguire la linea, riempire a righe, incidere a punti.
+- **Ordine dei lavori:** prima le incisioni e poi i tagli. Nei tagli i fori interni vengono prima del contorno che li contiene, così il pezzo non si stacca prima di essere finito. Fra un tracciato e l'altro si va al più vicino.
+- **Formato copiato dai file veri.** Intestazione, blocchi, passate con discesa in Z, potenza da 0 a 255 e miniatura per il touchscreen vengono dai G-code che il costruttore ha scritto per il laboratorio. Alcune righe hanno un significato non documentato: si scrivono identiche e il controllo non ne accetta altre.
+- **Il "guardiano".** Ogni file viene controllato prima di poter andare alla macchina. Rifiuta:
+  - coordinate fuori dal piano;
+  - potenze oltre quella dichiarata o oltre il 100 %;
+  - comandi non previsti;
+  - spostamenti a vuoto con il laser acceso;
+  - una testa che non torna all'altezza di partenza;
+  - un file che finisce con il laser acceso.
+- **Scoperta sul tempo.** Il calcolo della stima del costruttore è stato rifatto da zero: ogni movimento parte e arriva fermo, con l'accelerazione della macchina, più la pausa di ogni punto. Così la stima coincide con la sua entro lo 0,1 % su 9 lavori su 11 e al massimo entro il 3,6 % sugli altri. Una volta riprodotta, si può correggere: il software dà anche la **stima reale**, moltiplicata per quanto i lavori veri sono durati in più (+19 % per le incisioni a punti, +43 % per l'unico taglio misurato, un dato ancora da confermare).
+- **Collaudo, 14 nuove prove automatiche superate** (24 in tutto con quelle di L0):
+  - **tre tagli veri rifatti:** dal G-code del costruttore si ricostruisce il disegno e lo si ripassa nel nuovo software. L'ingombro coincide entro 0,005 mm (richiesto 0,1), la lunghezza di taglio è identica, il tempo è entro il 3,4 % (richiesto 5 %);
+  - il guardiano approva tutti gli 11 G-code del costruttore e rifiuta 8 file "cattivi" preparati apposta;
+  - lo stimatore resta entro il 5 % dal costruttore su tutti gli 11 lavori;
+  - colori, trasformazioni e forme SVG; livelli e colori DXF;
+  - riempimento con fori lasciati vuoti; fori prima dei contorni; disegno centrato; avviso se il disegno esce dal piano;
+  - un'incisione su linee aperte passa da sola al modo a linea, con un avviso;
+  - **durante il collaudo le connessioni di rete sono bloccate**, e si verifica che il database dell'osservatore e la cartella di lavoro del costruttore restino identici.
+- **Cosa manca:** il controllo a occhio dell'anteprima da parte del titolare. La prova sulla macchina vera arriva con la fase L3, passando dal software del costruttore.
+
 ## Lezioni
 
 - **Leggere prima di scrivere.** Il sorgente aperto del costruttore e i suoi stessi file di registro hanno dato protocollo, parametri e dati reali senza toccare la macchina.
 - **Confrontare i dati con i valori predefiniti.** "I valori del titolare" erano i preset del costruttore: questo cambia cosa proporre come partenza e cosa va davvero tarato.
 - **La sicurezza si mette nel codice, non nelle istruzioni.** Comandi vietati assenti, avvio assente fino alla fase che lo prevede, e prove automatiche che lo verificano a ogni modifica.
+- **Rifare i conti dell'altro prima di correggerli.** Riprodurre esattamente la stima del costruttore dà una base certa; solo dopo si applica la correzione imparata dai tempi veri. Correggere a occhio una stima che non si sa ricalcolare non si può collaudare.
+- **Il collaudo migliore usa i lavori veri.** Ricostruire il disegno dai file già eseguiti e ripassarlo nel nuovo software confronta i due programmi sullo stesso lavoro, al centesimo di millimetro.
