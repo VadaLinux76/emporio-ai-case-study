@@ -104,3 +104,6 @@ I valori di velocità e potenza "del titolare", letti dai file archiviati, sembr
 
 ### Rifare i conti dell'altro prima di correggerli
 La stima del tempo del costruttore è ottimista. Invece di correggerla a occhio, il calcolo è stato rifatto da zero fino a coincidere con il suo (accelerazione della macchina, pausa di ogni punto). Solo dopo si applica la correzione imparata dai tempi reali. Una correzione costruita su una base riprodotta si può collaudare; una correzione a occhio no. Dettagli nel [capitolo 11](11-software-laser.md).
+
+### Guardare come lavora davvero la persona
+Il progetto della pagina laser pensava a disegni vettoriali. I file di lavoro del laboratorio hanno mostrato che le incisioni nascono quasi sempre da immagini JPEG. Prima di costruire uno strumento conviene leggere che cosa la persona fa davvero, non che cosa si immagina che faccia. Dettagli nel [capitolo 11](11-software-laser.md).

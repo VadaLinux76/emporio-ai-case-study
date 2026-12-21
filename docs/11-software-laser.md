@@ -34,8 +34,8 @@ Ogni fase si chiude con un collaudo e con l'ok del titolare prima della successi
 | Fase | Cosa | Dove si prova | Stato |
 |---|---|---|---|
 | L0 | Database dei materiali: preset del costruttore + valori usati davvero | solo computer | **completata il 21/12/2026** |
-| L1 | Percorsi, G-code compatibile, anteprima, tempo previsto, "guardiano" che rifiuta file pericolosi | solo computer | **completata il 21/12/2026** (manca l'ok del titolare sull'anteprima) |
-| L2 | Pagina a colori stile LightBurn, piano 400 × 400 mm con la foto | solo computer | da fare |
+| L1 | Percorsi, G-code compatibile, anteprima, tempo previsto, "guardiano" che rifiuta file pericolosi | solo computer | **completata il 21/12/2026** (anteprima approvata dal titolare) |
+| L2 | Pagina a colori stile LightBurn, piano 400 × 400 mm con la foto | solo computer | **completata il 21/12/2026** (manca la prova del titolare con un lavoro vero) |
 | L3 | Il file arriva alla macchina passando da Luban | computer + persona | da fare |
 | L4 | Il ponte si collega e **solo legge** (stato, moduli, sportello) | macchina ferma, persona presente | da fare |
 | L5 | Ventola e fotocamera, riconoscimento del pezzo sul piano | macchina ferma, persona presente | da fare |
@@ -99,6 +99,29 @@ Ogni fase si chiude con un collaudo e con l'ok del titolare prima della successi
   - **durante il collaudo le connessioni di rete sono bloccate**, e si verifica che il database dell'osservatore e la cartella di lavoro del costruttore restino identici.
 - **Cosa manca:** il controllo a occhio dell'anteprima da parte del titolare. La prova sulla macchina vera arriva con la fase L3, passando dal software del costruttore.
 
+### 21/12/2026: L2, la pagina a colori (solo computer)
+- **Cosa fa:** una pagina web che gira solo su questo computer. Il titolare:
+  - trascina un disegno;
+  - sceglie materiale e spessore;
+  - posiziona il disegno sulla foto del piano, spostandolo, ridimensionandolo e ruotandolo;
+  - controlla gli strati per colore.
+
+  Con un clic ottiene il lavoro pronto: tempo totale e per strato (stima del costruttore e **tempo reale probabile**), metri di taglio, esito del guardiano, miniatura per il touchscreen, percorso animato e file da scaricare.
+- **Gli strati come LightBurn.** Ogni colore del disegno è uno strato, con il numero standard (00 nero, 01 blu incisione, 02 rosso taglio) e i valori del materiale. Accanto a ogni valore c'è da dove viene: lavori già fatti, preset del costruttore o "a mano". I colori sconosciuti restano spenti finché il titolare non li imposta.
+- **Scoperta: il lavoro vero parte da immagini, non da vettori.** Dai file del software del costruttore si vede che le incisioni del laboratorio nascono da immagini JPEG, ricalcate e incise a punti. La pagina quindi accetta anche immagini: i pixel scuri diventano punti. Su un lavoro vero, alla stessa misura e nella stessa posizione, il risultato è 23.083 punti contro 24.926, e 21,8 minuti contro 22,4. Il costruttore ricalca l'immagine in contorni e così ingrossa un po' le linee.
+- **Seconda scoperta: la foto raddrizzata c'è già.** Il software del costruttore salva la foto del piano già raddrizzata, 1200 × 1200 pixel per 400 × 400 mm. La pagina la usa come sfondo, letta senza modificarla. Il raddrizzamento fatto da noi arriva con la fase L5.
+- **Sicurezza della pagina:**
+  - ascolta solo sull'indirizzo locale;
+  - rifiuta richieste che arrivano da altri siti;
+  - accetta solo i formati previsti;
+  - scrive solo nella sua cartella dei lavori;
+  - controlla spessore e potenza;
+  - non ha nessun collegamento alla macchina.
+- **Collaudo:**
+  - **36 prove automatiche** in tutto, di cui 12 nuove, superate. La pagina vera viene avviata su copie del database e di una cartella temporanea, con le connessioni non locali bloccate. Si provano strati proposti, lavoro preparato e scaricato, immagini, scala e rotazione, e le richieste sbagliate (formato, spessore, potenza, percorsi che escono dalla cartella).
+  - **Prova nel browser:** la posizione scelta sulla pagina coincide al centesimo con l'ingombro del file prodotto, anche con il disegno ruotato. La stessa prova ha fatto correggere una tabella troppo larga.
+- **Cosa manca:** la prova del titolare. Prepara un lavoro vero dalla pagina, apre il file nel software del costruttore e confronta tempo e anteprima.
+
 ## Lezioni
 
 - **Leggere prima di scrivere.** Il sorgente aperto del costruttore e i suoi stessi file di registro hanno dato protocollo, parametri e dati reali senza toccare la macchina.
@@ -106,3 +129,4 @@ Ogni fase si chiude con un collaudo e con l'ok del titolare prima della successi
 - **La sicurezza si mette nel codice, non nelle istruzioni.** Comandi vietati assenti, avvio assente fino alla fase che lo prevede, e prove automatiche che lo verificano a ogni modifica.
 - **Rifare i conti dell'altro prima di correggerli.** Riprodurre esattamente la stima del costruttore dà una base certa; solo dopo si applica la correzione imparata dai tempi veri. Correggere a occhio una stima che non si sa ricalcolare non si può collaudare.
 - **Il collaudo migliore usa i lavori veri.** Ricostruire il disegno dai file già eseguiti e ripassarlo nel nuovo software confronta i due programmi sullo stesso lavoro, al centesimo di millimetro.
+- **Guardare come lavora davvero la persona.** Il piano prevedeva disegni vettoriali; i file del laboratorio hanno mostrato che si parte quasi sempre da immagini. Una pagina perfetta per i vettori sarebbe stata inutile per il lavoro di tutti i giorni.
