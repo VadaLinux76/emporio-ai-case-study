@@ -129,6 +129,7 @@ Ogni fase si chiude con un collaudo e con l'ok del titolare prima della successi
   - Confrontando la foto grezza con quella raddrizzata, che il programma lascia sul disco, si è ricostruita la calibrazione della macchina. Il raddrizzamento rifatto coincide con l'originale a meno della compressione JPEG.
   - **Scoperta:** il registro mostra che tutte le foto sono state scattate nel "modo normale", adatto solo ai pezzi sottili, anche per un pezzo di 50 mm. Con un pezzo alto la foto lo mostra più grande e spostato. Il costruttore offre una compensazione che alza la fotocamera di quanto è alto il pezzo, esatta però solo fino a 90 mm.
   - Per i pezzi più alti serve una misura (la distanza fra fotocamera e piano) da fare con il titolare presente.
+- **Prova dopo il riavvio:** scegliendo l'acrilico nero la pagina non mostrava gli strati. Il database del costruttore non ha l'incisione per l'acrilico nero, e a dieci materiali manca un'operazione. Ora lo strato resta vuoto e spento, con l'invito a scrivere i valori dopo un test materiale: nessun valore inventato.
 
 ## Lezioni
 
