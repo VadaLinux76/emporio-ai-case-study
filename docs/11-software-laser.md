@@ -1,0 +1,81 @@
+# 11. edo-laser: un software laser scritto da zero
+
+Caso di studio su come portare un sistema AI da **osservare** la macchina ([capitolo 6](06-osservatore-macchina.md)) a **prepararle il lavoro**, senza mai darle il via da solo. Questo capitolo è un **diario**: si aggiorna a ogni fase, con quello che è stato fatto, cosa si è scoperto e come è stato collaudato.
+
+## Il problema
+
+Il laboratorio lavora soprattutto con il laser da 10 W della Snapmaker Artisan. Oggi ogni lavoro si prepara a mano nel software del costruttore (Luban):
+- importare il disegno;
+- scegliere materiale, velocità e potenza;
+- posizionare il disegno sulla foto del piano;
+- mandarlo alla macchina.
+
+Il titolare vuole automatizzare tutto **tranne due cose**: caricare il materiale e dare il via. Chiede un software scritto da zero che:
+- riprenda le funzioni di Luban;
+- gestisca i colori come LightBurn, dove ogni colore del disegno è uno strato con i suoi parametri;
+- parta dai valori dei materiali che Luban già contiene.
+
+## Le scelte di progetto
+
+| Scelta | Perché |
+|---|---|
+| **Prima il piano, poi il codice.** Piano scritto e approvato dal titolare prima di qualsiasi riga | Su una macchina laser un errore di progetto è un rischio fisico |
+| **Luban come riferimento, non come base.** Si studia il suo sorgente aperto e la libreria del protocollo di comunicazione per capire *cosa* fa; il codice si riscrive | Indipendenza dagli aggiornamenti del costruttore; codice nostro, senza copiare quello del costruttore |
+| **Un solo processo parla con la macchina** (il "ponte"). Ogni altro componente passa da lui | La macchina accetta una sola connessione: due programmi collegati insieme sarebbero un guasto in attesa di succedere |
+| **Comandi divisi in categorie**: lettura, accessori, movimento, file, stop/pausa, avvio, vietati | Ogni categoria ha chi la può usare. Gli agenti leggono e preparano, i movimenti richiedono la persona presente, i comandi che accendono il laser fuori da un lavoro non esistono nel codice |
+| **L'avvio non esiste** finché non si arriva alla fase della doppia conferma (codice a 4 cifre e sportello aperto e richiuso dopo la richiesta) | La regola più sicura è quella che non si può violare per errore |
+| **Convivenza con Luban.** Prima solo file preparati e aperti in Luban, poi "passaggio di mano" esplicito: uno solo alla volta, e la pagina dice sempre chi ha la macchina | Luban resta la riserva finché il nuovo software non è collaudato |
+| **Riuso del convertitore** ([capitolo 9](09-convertitore-laser.md)): i suoi file rosso = taglio e blu = incisione diventano subito due strati | Un solo motore di geometria per tutto il laboratorio |
+
+## Le fasi
+
+Ogni fase si chiude con un collaudo e con l'ok del titolare prima della successiva. Le prime quattro non toccano la macchina.
+
+| Fase | Cosa | Dove si prova | Stato |
+|---|---|---|---|
+| L0 | Database dei materiali: preset del costruttore + valori usati davvero | solo computer | **completata il 21/12/2026** |
+| L1 | Percorsi, G-code compatibile, anteprima, tempo previsto, "guardiano" che rifiuta file pericolosi | solo computer | da fare |
+| L2 | Pagina a colori stile LightBurn, piano 400 × 400 mm con la foto | solo computer | da fare |
+| L3 | Il file arriva alla macchina passando da Luban | computer + persona | da fare |
+| L4 | Il ponte si collega e **solo legge** (stato, moduli, sportello) | macchina ferma, persona presente | da fare |
+| L5 | Ventola e fotocamera, riconoscimento del pezzo sul piano | macchina ferma, persona presente | da fare |
+| L6 | Spessore del materiale, altezza, caricamento del file **senza avvio** | persona presente | da fare |
+| L7 | Stato reale del lavoro; poi avvio protetto con doppia conferma | persona presente, decisione documentata | da fare |
+| L8 | Gli agenti preparano il lavoro e mandano anteprima e tempo al titolare | copie degli agenti, poi reale | da fare |
+
+## Diario
+
+### 21/12/2026: analisi e piano
+- **Durante l'analisi la macchina stava lavorando.** Lo studio è stato fatto senza contatto: sorgente, libreria installata, registro di Luban e file archiviati dall'osservatore. Nessuna connessione e nessun pacchetto verso la macchina.
+- **Il protocollo è ricostruito dalla libreria del costruttore:**
+  - formato del pacchetto, controlli di integrità, "battito" con lo stato della macchina;
+  - comandi per ventola, fotocamera, spessore, caricamento, avvio, pausa e stop;
+  - lettura dello sportello.
+- **Dal registro di Luban si leggono i dati reali** della testa laser (lunghezza focale e altezza della piattaforma), gli spessori usati e la posizione della foto. Serviranno per calcolare l'altezza di lavoro.
+- **Un rischio trovato studiando:** la foto del piano si scatta con la testa a un'altezza fissa. Con un pezzo molto alto la testa potrebbe urtarlo. Nel piano lo spessore diventa obbligatorio *prima* della foto.
+
+### 21/12/2026: L0 completata, database dei materiali
+- **Cosa fa:**
+  - legge i 45 preset del costruttore per la Artisan con il laser 10 W, sempre in sola lettura (materiale, tipo di lavoro, spessore, velocità, potenza, passate, passo);
+  - risolve l'eredità dei valori fra i tre livelli di definizione;
+  - li salva in un database con l'impronta di ogni file, così un aggiornamento di Luban si vede subito;
+  - legge i G-code archiviati e ricava, percorso per percorso, i valori usati davvero.
+- **Scoperte:**
+  - **Il titolare usa i preset del costruttore tali e quali.** Il taglio è il preset "compensato 3 mm"; l'incisione è il preset "tiglio a punti", usato anche su pioppo e faggio. Senza il confronto automatico si sarebbe pensato a valori personalizzati.
+  - **Il pioppo non esiste fra i preset.** Il software propone i valori dei lavori riusciti e li segna "da confermare con un test materiale".
+  - **Un file di Luban contiene più percorsi**, e solo il primo ha l'intestazione completa. Velocità e potenza vanno lette dal corpo di ogni percorso.
+  - **Le stime di tempo del costruttore sono ottimiste:** dal 13 al 43 % in meno del tempo reale nei lavori misurati dall'osservatore. Lo stimatore della fase L1 si correggerà con i tempi veri.
+- **Collaudo, 10 prove automatiche superate:**
+  - 45 preset importati, tre controllati a mano;
+  - reimportare non crea doppioni;
+  - un preset modificato viene segnalato;
+  - **i file del costruttore e il database dell'osservatore restano identici** (impronta e data controllate prima e dopo);
+  - lettura di un G-code a due percorsi;
+  - proposta per il pioppo;
+  - lettura dell'archivio vero: 80 percorsi da 11 lavori, nessuno senza velocità o potenza.
+
+## Lezioni
+
+- **Leggere prima di scrivere.** Il sorgente aperto del costruttore e i suoi stessi file di registro hanno dato protocollo, parametri e dati reali senza toccare la macchina.
+- **Confrontare i dati con i valori predefiniti.** "I valori del titolare" erano i preset del costruttore: questo cambia cosa proporre come partenza e cosa va davvero tarato.
+- **La sicurezza si mette nel codice, non nelle istruzioni.** Comandi vietati assenti, avvio assente fino alla fase che lo prevede, e prove automatiche che lo verificano a ogni modifica.

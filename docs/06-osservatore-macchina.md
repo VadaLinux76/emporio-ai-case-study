@@ -34,6 +34,8 @@ Il servizio **non invia nulla alla macchina**, non apre connessioni proprie alla
 
 Anche nella fase 4, l'avvio a distanza richiede una conferma distinta da parte della persona davanti alla macchina.
 
+Le fasi 3 e 4 per il laser sono diventate un progetto a sé, **edo-laser**, raccontato fase per fase nel [capitolo 11](11-software-laser.md).
+
 ## Lezione di progetto
 
 Separare **osservare** da **agire** è la scelta che ha permesso di iniziare subito, senza rischi, producendo già dati utili. L'automazione vera arriva dopo, quando i dati sono affidabili.

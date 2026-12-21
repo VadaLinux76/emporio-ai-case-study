@@ -35,6 +35,7 @@ L'obiettivo non è "sostituire le persone con l'AI", ma mostrare come un sistema
 | [docs/08-roadmap.md](docs/08-roadmap.md) | Dove può arrivare il sistema e limiti attuali |
 | [docs/09-convertitore-laser.md](docs/09-convertitore-laser.md) | Da disegno a file a linea singola per il laser: agente dedicato e pagina pubblica protetta |
 | [docs/10-studio-laser.md](docs/10-studio-laser.md) | Area clienti a crediti: progettare con AI, lavagna o immagine, produrre su appuntamento (in prova) |
+| [docs/11-software-laser.md](docs/11-software-laser.md) | edo-laser, software laser scritto da zero: piano, fasi e diario dei collaudi (in sviluppo) |
 
 ## Esempio eseguibile
 

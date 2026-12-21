@@ -98,3 +98,6 @@ Profili, cataloghi, parametri e listini sono documenti versionati. Il modello è
 
 ### Separare dati personali e conoscenza riutilizzabile
 Dati identificativi nel gestionale; procedure e lezioni nei documenti riutilizzabili, senza nomi. Questa separazione va progettata prima, non sistemata dopo.
+
+### Prima di tarare, confrontare con i valori predefiniti
+I valori di velocità e potenza "del titolare", letti dai file archiviati, sembravano personalizzati. Il confronto automatico con i preset del costruttore ha mostrato che erano preset usati tali e quali, uno dei quali pensato per un altro legno. Cambia cosa va davvero tarato con un test materiale. Dettagli nel [capitolo 11](11-software-laser.md).
