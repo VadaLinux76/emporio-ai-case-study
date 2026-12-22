@@ -131,6 +131,23 @@ Ogni fase si chiude con un collaudo e con l'ok del titolare prima della successi
   - Per i pezzi più alti serve una misura (la distanza fra fotocamera e piano) da fare con il titolare presente.
 - **Prova dopo il riavvio:** scegliendo l'acrilico nero la pagina non mostrava gli strati. Il database del costruttore non ha l'incisione per l'acrilico nero, e a dieci materiali manca un'operazione. Ora lo strato resta vuoto e spento, con l'invito a scrivere i valori dopo un test materiale: nessun valore inventato.
 
+### 21–22/12/2026: prova della fotocamera sulla macchina
+
+Il titolare era presente e il laser spento. Le foto le ha scattate lui, con il programma del costruttore. Il nuovo software ha solo letto i file che quel programma salva sul computer: nessuna connessione alla macchina e nessun comando.
+
+- **Un foglio stampato apposta.** È una scacchiera A4 di quadrati da 20 mm, con 88 incroci che il computer ritrova al decimo di pixel, più un righello di controllo da 100 mm. Il titolare ha misurato il righello: la stampa è giusta.
+- **Due foto dello stesso foglio, con la testa a due altezze diverse (50 mm di differenza).** Dal rimpicciolimento dei quadrati si ricavano:
+  - la distanza fra fotocamera e piano, 338,9 mm;
+  - il punto che resta fermo quando la testa sale.
+
+  Non sono scritti in nessun manuale.
+- **Una verifica che poteva fallire.** La previsione è stata scritta prima di vedere la foto. Poi il titolare ha alzato il foglio su un supporto:
+  - dalla foto risulta un'altezza di **46,4 mm**;
+  - il metro dava **46,5 mm**.
+
+  Al primo tentativo il foglio era rimasto sul piano, e la misura lo ha detto subito: altezza zero. Quella foto è servita a stimare l'errore del metodo, circa 1 mm.
+- **Cosa cambia.** Un oggetto alto 5 cm fotografato nel modo pensato per i pezzi sottili appare più grande del 16 %: fino a 3,5 cm fuori posto vicino ai bordi del piano. La correzione del programma del costruttore è esatta fino a 9 cm di altezza; oltre sbaglia, di 2,6 cm a 20 cm. Il nuovo software potrà fare il conto giusto fino al limite della macchina. Sopra i 30 cm circa la fotocamera vede solo una zona piccola, e lì servono il puntatore rosso o un segno di prova.
+
 ## Lezioni
 
 - **Leggere prima di scrivere.** Il sorgente aperto del costruttore e i suoi stessi file di registro hanno dato protocollo, parametri e dati reali senza toccare la macchina.
@@ -140,3 +157,4 @@ Ogni fase si chiude con un collaudo e con l'ok del titolare prima della successi
 - **Il collaudo migliore usa i lavori veri.** Ricostruire il disegno dai file già eseguiti e ripassarlo nel nuovo software confronta i due programmi sullo stesso lavoro, al centesimo di millimetro.
 - **Guardare come lavora davvero la persona.** Il piano prevedeva disegni vettoriali; i file del laboratorio hanno mostrato che si parte quasi sempre da immagini. Una pagina perfetta per i vettori sarebbe stata inutile per il lavoro di tutti i giorni.
 - **Le impostazioni predefinite sono decisioni.** Mettere "pannello di legno da 3 mm" come valore di partenza sembrava comodo, ma escludeva metà dei lavori veri. Dove l'errore costa (fuoco, urti), meglio chiedere ogni volta.
+- **Una prova vale se può fallire.** La previsione scritta prima di guardare la foto ha reso la verifica onesta. Quando il foglio non era stato sollevato, i numeri lo hanno mostrato invece di adattarsi a quello che ci si aspettava.
